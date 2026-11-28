@@ -9,8 +9,8 @@ COMPONENTS:
   - share
   - short
   - swatch
-  - thumbnail
   - train
+  - thumbnail
   - token
   - marker
   - market2d

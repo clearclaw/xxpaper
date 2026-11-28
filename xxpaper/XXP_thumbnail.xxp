@@ -40,7 +40,7 @@ thumbnail:
     v_center: 0
     # x: 50
     x: $[${thumbnail_interior_box/x} / 2]
-    y: $[${thumbnail_interior_box/y} * 2 / 9]
+    y: $[${thumbnail_interior_box/y} * 2 / 7]
 
   note_text:
     fill: $[black_or_white (${thumbnail_interior_box/fill})]
@@ -51,5 +51,5 @@ thumbnail:
     v_center: -1
     # x: 50
     x: $[${thumbnail_interior_box/x} / 2]
-    y: $[${thumbnail_interior_box/y} / 8]
+    y: $[${thumbnail_interior_box/y} / 9]
 

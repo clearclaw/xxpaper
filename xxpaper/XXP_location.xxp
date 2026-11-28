@@ -61,8 +61,8 @@ location:
   
   long_name_text:
     size: 14
-    x: $[(${asset_interior_box/y} - ${side_bar_box/x} - ${side_bar_box/x_inset}) / 2.0 + ${side_bar_box/x} + ${side_bar_box/x_inset}]
-    y: $[(${asset_interior_box/x} / 2) - 7 + 1]
+    x: $[(${asset_interior_box/y} - ${side_bar_box/y} - ${side_bar_box/y_inset}) / 2.0 + ${side_bar_box/y} + ${side_bar_box/y_inset}]
+    y: $[(${asset_interior_box/x} / 2) - 7 - ${side_bar_box/x_inset} + 1 + ${long_name_text/x_inset}]
     fill: $[black_or_white (${asset_interior_box/fill})]
     v_center: 0
   

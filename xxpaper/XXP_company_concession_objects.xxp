@@ -2,6 +2,8 @@ TEMPLATE_concession_default:
   - asset_interior_box
   - rotate
   - side_bar_box
+  - side_bar_split1_box
+  - side_bar_split2_box
   - token_embed
   - top_bar_box
   - closes_text
@@ -9,7 +11,6 @@ TEMPLATE_concession_default:
   - comment_text
   - bottom_bar_box
   - cost_text
-  - revenue_text
   - bid_text
 
 _:
@@ -49,6 +50,22 @@ side_bar_box:
   y: ${asset_interior_box/x}
   fill: ${_/_related_fill}
 
+side_bar_split1_box:
+  suppress: $[n != "1"]
+  x_inset: 21
+  y_inset: 0
+  x: 2
+  y: ${asset_interior_box/x}
+  fill: $[black_or_white (${side_bar_box/fill})]
+
+side_bar_split2_box:
+  suppress: $[n != "1"]
+  x_inset: 21
+  y_inset: 0
+  x: 2
+  y: ${asset_interior_box/x}
+  fill: $[black_or_white (${side_bar_box/fill})]
+
 token_embed:
   suppress: False
   typ: token
@@ -68,7 +85,7 @@ comment_text:
   v_center: -1
   typeface: ${DEFAULT/typeface_italic}
   size: 8
-  fill: $[black_or_white (${asset_interior_box/fill})]  
+  fill: $[black_or_white (${asset_interior_box/fill})]
 
 bottom_bar_box:
   x: ${asset_interior_box/y}
@@ -91,4 +108,4 @@ bid_text:
   v_center: 0
   typeface: ${DEFAULT/typeface_bold_italic}
   size: 11
-  fill: $[black_or_white (${money_bar_box/fill})]
+  fill: $[black_or_white (${bottom_bar_box/fill})]

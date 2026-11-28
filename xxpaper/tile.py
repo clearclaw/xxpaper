@@ -361,6 +361,8 @@ def items (canvas, asset):
           catalogue["instance_index"])
       if ndx is not None:
         for n in sorted (ndx.keys ()):
+          if ndx[n] is not None and ndx[n].get ("suppress", False):
+            continue
           rc.append (Tile (asset, canvas, name, n))
     else:
       rc.append (Tile (asset, canvas, name, 0))

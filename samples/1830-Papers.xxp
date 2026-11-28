@@ -4,6 +4,11 @@ company:
     token_1_text_text: Free
     token_2_text_text: $40
 
+  charter:
+    _:
+      token_1_text_fill: ${colour/xxp/L_RED}
+      token_1_text_typeface: ${DEFAULT/typeface_italic}
+
   index:
 
     B&M:
@@ -11,7 +16,7 @@ company:
         long_name_text_text: |
             Boston & Maine
         short_name_text_text: B&M
-        token_1_text_text: Free
+        token_1_text_text: E23
         token_2_text_text: $40
         _major_fill: ${colour/wikipedia/ultramarine}
         name_stripe_box_suppress: True
@@ -33,7 +38,7 @@ company:
         long_name_text_text: |
             Baltimore & Ohio
         short_name_text_text: B&O
-        token_1_text_text: Free
+        token_1_text_text: I15
         token_2_text_text: $40
         token_3_text_text: $100
         _major_fill: ${colour/wikipedia/banana_yellow}
@@ -58,7 +63,7 @@ company:
             Canadian Pacific
             Railroad
         short_name_text_text: CPR
-        token_1_text_text: Free
+        token_1_text_text: A19
         token_2_text_text: $40
         token_3_text_text: $100
         token_4_text_text: $100
@@ -77,7 +82,7 @@ company:
             Chesapeake & Ohio
             Railroad
         short_name_text_text: C&O
-        token_1_text_text: Free
+        token_1_text_text: F6
         token_2_text_text: $40
         token_3_text_text: $100
         _major_fill: ${colour/hollasch/cerulean}
@@ -97,7 +102,7 @@ company:
         long_name_text_text: |
             Erie Railroad
         short_name_text_text: ERIE
-        token_1_text_text: Free
+        token_1_text_text: E11
         token_2_text_text: $40
         token_3_text_text: $100
         _major_fill: ${colour/x11/yellow}
@@ -115,7 +120,7 @@ company:
             New York, New Haven
             & Hartford Railway
         short_name_text_text: NYH
-        token_1_text_text: Free
+        token_1_text_text: G19
         token_2_text_text: $40
         _major_fill: ${colour/x11/sandybrown}
         _major_fill_2: ${colour/x11/bisque}
@@ -142,7 +147,7 @@ company:
             New York Central
             Railroad
         short_name_text_text: NYC
-        token_1_text_text: Free
+        token_1_text_text: E19
         token_2_text_text: $40
         token_3_text_text: $100
         token_4_text_text: $100
@@ -165,7 +170,7 @@ company:
              Pennsylania
              Railroad
         short_name_text_text: PRR
-        token_1_text_text: Free
+        token_1_text_text: H12
         token_2_text_text: $40
         token_3_text_text: $100
         token_4_text_text: $100

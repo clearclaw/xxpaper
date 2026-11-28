@@ -45,8 +45,8 @@ raven==6.10.0
     # via -r requirements.in
 #reportlab==3.6.9
     # via -r requirements.in
-setuptools-lint==0.6.0
-    # via cfgstack
+#setuptools-lint==0.6.0
+#    # via cfgstack
 six==1.16.0
     # via logtool
 toml==0.10.2
